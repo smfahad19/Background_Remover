@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Removed</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Background Removed Successfully!</h1>
+
+    <div>
+        <p>Preview:</p>
+        <img src="{{ url_for('static', filename='results/' + filename) }}">
+    </div>
+
+    <br>
+    <a href="{{ url_for('index') }}">Remove Another Image</a>
+    <a href="{{ url_for('download', filename=filename) }}">Download Image</a>
+</body>
+</html>
